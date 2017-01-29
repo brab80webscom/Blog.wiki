@@ -1,7 +1,7 @@
 Dans ses Rapports intérimaires  
-* [**#1**][7] (structure financière de l'ACP),  
-* [**#2**][8] (évolution du volume des arriérés de charges) et  
-* [**#4**][9] (mise en &oelig;uvre des obligations comptables) en vue de l'AG du 27.02.2014,  
+* [**#1**](http://daytodaydr.webs.com/Rapp_2014/Rapport_Interimaire_1_(2014).pdf) (structure financière de l'ACP),  
+* [**#2**](http://daytodaydr.webs.com/Rapp_2014/Rapport_interimaire_2_(2014).pdf) (évolution du volume des arriérés de charges) et  
+* [**#4**](http://daytodaydr.webs.com/Rapp_2014/Rapport_Interimaire_4_(2014).pdf) (mise en &oelig;uvre des obligations comptables) en vue de l'AG du 27.02.2014,  
 le Commissaire aux comptes avait déjà mis en avant l'existence :
 
 * d'une détérioration de 35.905,57 &euro; du compte à vue du 31.12.2010 au 08.08.2013 ;  
