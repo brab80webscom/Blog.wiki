@@ -14,4 +14,7 @@ C'est principalement à cause de ces phénomènes préoccupants qu'il avait reco
 
 ------
 
-x
+Certains de ces phénomènes affectent des postes d'Actif et d'autres des postes de Passif.  
+Les chiffres sont extraits du bilan au 31.12.2010 et du bilan au 30.06.2013, tous deux présentés par la *SA Regimo NV*.
+
+ 
