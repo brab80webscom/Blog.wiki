@@ -2,4 +2,4 @@
 
 ### Comptes financiers
 
-1. **[Besoins en trésorerie]()**
+1. **[Besoins en trésorerie](https://github.com/brab80webscom/Blog/wiki/Besoins-en-tresorerie)**
