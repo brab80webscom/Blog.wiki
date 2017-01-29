@@ -17,4 +17,6 @@ C'est principalement à cause de ces phénomènes préoccupants qu'il avait reco
 Certains de ces phénomènes affectent des postes d'Actif et d'autres des postes de Passif.  
 Les chiffres sont extraits du [bilan au 31.12.2010](http://brab80.webs.com/Bilan_20101231.html) et du [bilan au 30.06.2013](http://brab80.webs.com/Bilan_20130630.html), tous deux présentés par la *SA Regimo NV*.
 
- 
+-----
+
+**[Les déséquilibres en un coup d'&oelig;il](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxicmFiODBpbnZlbnQyMDE2fGd4OjY5ZjkxOGE0MDQwZTAxNDk)**
