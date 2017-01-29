@@ -14,7 +14,7 @@ Ceci doit impliquer une parfaite étanchéité entre les deux comptes : seuls le
 
 Au cours de la période d'inventaire {01.01.2011-08.08.2013}, les [**transferts légalement interdits**](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxicmFiODBpbnZlbnQyMDE2fGd4OjEwYTczYjdhZjM2Y2E1Njg) ont été de 234.660,45 &euro; supérieurs aux transferts qui avaient été autorisés au préalable par des décisions de l'Assemblée Générale.
 
-Très rapidement (janvier 2011), puisque les créances présentées par les fournisseurs submergeait sa trésorerie, le syndic *SA Regimo NV** a commencé à effectuer des transferts à partir du compte à terme ([libellé "*Roodebeek*"](), puis a agi de la même manière tout au long de la période d'inventaire à chaque fois que le compte à vue menaçait de subir un découvert (voir graphique ci-dessous).
+Très rapidement (janvier 2011), puisque les créances présentées par les fournisseurs submergeait sa trésorerie, le syndic *SA Regimo NV* a commencé à effectuer des transferts à partir du compte à terme ([libellé "*Roodebeek*"](), puis a agi de la même manière tout au long de la période d'inventaire à chaque fois que le compte à vue menaçait de subir un découvert (voir graphique ci-dessous).
 
 ![](https://sites.google.com/site/brab80invent2016/conclusions/Exces_de_Transferts.png?attredirects=0)
 
