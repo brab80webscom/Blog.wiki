@@ -7,7 +7,7 @@ Dans ses Rapports intérimaires :
 le Commissaire aux comptes avait déjà mis en avant l'existence :
 
 * d'une détérioration de 35.905,57 &euro; du compte à vue du 31.12.2010 au 08.08.2013 ;  
-* d'une détérioration de 145.762,54 &euros; du compte à terme du 31.12.2010 au 30.06.2013 ;  
+* d'une détérioration de 145.762,54 &euro; du compte à terme du 31.12.2010 au 30.06.2013 ;  
 * d'une augmentation de 269.521,93 &euro; des arriérés de charges du 31.12.2010 au 30.06.2013.
 
 C'est principalement à cause de ces phénomènes préoccupants qu'il avait recommandé le refus des comptes et bilans des exercices comptables 2011, 2012 et 2013.
