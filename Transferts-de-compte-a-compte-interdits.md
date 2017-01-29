@@ -7,7 +7,7 @@ La 5° mission légale impose en particulier que :
 
 ---
 
-Ceci implique une parfaite étanchéité entre les deux comptes : <u>seuls les transferts autorisés au préalable par l'assemblée générale sont licites</u>.
+Ceci doit impliquer une parfaite étanchéité entre les deux comptes : seuls les transferts (= décisions de travaux, frais de  mise en conformité des statuts) qui avaient été autorisés au préalable par l'Assemblée Générale sont à considérer comme licites. Dès lors,
 
 > tous les autres transferts du compte à vue (fonds de roulement) vers le compte à terme (fonds de réserve) sont **légalement interdits** ;
 > tous les autres transferts du compte à terme (fonds de réserve) vers le compte à vue (fonds de roulement) sont **légalement interdits** ;
