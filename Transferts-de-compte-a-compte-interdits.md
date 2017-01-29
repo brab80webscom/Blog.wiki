@@ -13,3 +13,6 @@ Ceci implique une parfaite étanchéité entre les deux comptes : <u>seuls les t
 > tous les autres transferts du compte à terme (fonds de réserve) vers le compte à vue (fonds de roulement) sont **légalement interdits** ;
 
 Au cours de la période d'inventaire {01.01.2011-08.08.2013}, les [**transferts légalement interdits**](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxicmFiODBpbnZlbnQyMDE2fGd4OjEwYTczYjdhZjM2Y2E1Njg) ont été de 234.660,45 &euro; supérieurs aux transferts qui avaient été autorisés au préalable par des décisions de l'Assemblée Générale.
+
+![](https://sites.google.com/site/brab80invent2016/conclusions/Exces_de_Transferts.png?attredirects=0)
+
